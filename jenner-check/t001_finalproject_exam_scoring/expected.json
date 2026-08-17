@@ -1,0 +1,26 @@
+{
+  "_captured_at": "2026-08-17T16:58:00Z",
+  "_captured_run_id": "r_29097ffd76244fe491710487dfdc0e3b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.FormA (9 rows, 151 columns).",
+    "NOTE: Wrote work.FormB (9 rows, 151 columns).",
+    "NOTE: Table work.Form_merged_A created.",
+    "NOTE: Table work.Form_merged_B created.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: PROC PRINT completed: 1 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "Section A: Student Scores Sorted by Student ID",
+    "Section B: Question Analysis Sorted by Exam Form and Question Number"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
