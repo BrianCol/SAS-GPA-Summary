@@ -1,0 +1,34 @@
+
+Student  Scores  Question  Form
+-------  ------  --------  ----
+1             0         1  A
+1             1         2  A
+1             0         3  A
+1             1         4  A
+1             1         5  A
+1             1         6  A
+1             1         7  A
+1             1         8  A
+1             1         9  A
+1             0        10  A
+
+... 90 more observations (showing 10 of 100)
+
+                                             FormA and Domains FormA Merged
+
+
+Question  Scores  Student  Form  DomainNum
+--------  ------  -------  ----  ---------
+       1       0  1        A             5
+       2       1  1        A             4
+       3       0  1        A             5
+       4       1  1        A             5
+       5       1  1        A             2
+       6       1  1        A             4
+       7       1  1        A             2
+       8       1  1        A             3
+       9       1  1        A             5
+      10       0  1        A             2
+
+... 90 more observations (showing 10 of 100)
+

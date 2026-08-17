@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_answer_key_scoring_domain_join",
+  "source_file": "FinalProject.sas",
+  "source_blob_sha": "c673b2c937e43ab92bf503821376f451b560e7b0",
+  "source_commit": "1bb25a9475aa2b004fc1b86214ecb1d26ba1e34a",
+  "notes": "Isolates Part 1 (array-based per-question scoring: compares each student's Q1-Q150 responses against the AAAAKEY answer-key row via a DATA step array/retain pattern) and Part 2 (PROC SQL inner join classifying each scored question into one of five knowledge domains via Domains FormA.csv) from FinalProject.sas -- the two building blocks the rest of the report's rollups are built on. The PROC IMPORTs reading FormA.csv and Domains FormA.csv from /folders/myfolders/HW124/FinalProject/ were replaced with inline DATALINES: answer key + 8 sampled students from FormA.csv, and the full 150-row Domains FormA.csv (kept whole since QuestionNum spans 1-150 and the join is exact-match). Scoring/join logic untouched; two PROC PRINTs (already commented out in the source) re-enabled to surface the intermediate tables."
+}

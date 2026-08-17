@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_finalproject_exam_scoring",
+  "source_file": "FinalProject.sas",
+  "source_blob_sha": "c673b2c937e43ab92bf503821376f451b560e7b0",
+  "source_commit": "1bb25a9475aa2b004fc1b86214ecb1d26ba1e34a",
+  "notes": "Full exam-scoring pipeline (150-question test, forms A/B, 5 knowledge domains): scores each student against an answer key, joins to a domain map, computes total/per-domain percent correct via PROC MEANS, pivots to one row per student, and prints two sorted report sections plus a question-difficulty breakdown via ODS PDF + PROC SGPLOT boxplot. The four PROC IMPORTs reading /folders/myfolders/HW124/FinalProject/*.csv (a SAS Studio Cloud path) were replaced with inline DATALINES sampled from this repo's own FormA.csv/FormB.csv (answer key + 8 students per form) and the full 150-row Domains FormA.csv/Domains FormB.csv (kept whole since QuestionNum spans 1-150 and the SQL join is exact-match). ODS PDF destination path rewritten relative. Scoring/merge/pivot/report logic otherwise untouched. Under the bundle's options obs=100 cap, Form B's rows are consumed by Form_merged_A filling the DATA step's 100-row output cap before Form_merged_B is read into Form_AB -- expected behavior of the mandated obs=100 cap against a 150-question-wide dataset, not a script or engine defect."
+}

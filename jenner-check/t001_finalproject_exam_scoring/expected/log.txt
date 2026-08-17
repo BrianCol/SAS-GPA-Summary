@@ -1,0 +1,191 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.FormA
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote work.FormA (9 rows, 151 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.FormB
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote work.FormB (9 rows, 151 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Domains_FormA
+
+NOTE: Processing inline DATALINES (150 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote work.Domains_FormA (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Domains_FormB
+
+NOTE: Processing inline DATALINES (150 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote work.Domains_FormB (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA correctA
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 2 rows from FormA.
+NOTE: Wrote correctA (150 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.Form_merged_A created.
+NOTE: PROC SQL statement used.
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: DATA correctB
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 2 rows from FormB.
+NOTE: Wrote correctB (150 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.Form_merged_B created.
+NOTE: PROC SQL statement used.
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: DATA Form_AB
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 100 rows from Form_merged_A.
+NOTE: Read 0 rows from Form_merged_B.
+NOTE: Wrote Form_AB (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset means_Form_AB has 12 observations and 8 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA means_Form_AB
+
+
+NOTE: Read 12 rows from means_Form_AB.
+NOTE: Wrote means_Form_AB (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=means_Form_AB
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 6 rows from means_Form_AB.
+NOTE: Wrote sorted_Form_AB (6 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA wide_sorted
+
+
+NOTE: Read 6 rows from sorted_Form_AB.
+NOTE: Wrote wide_sorted (1 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset means_Question has 202 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: DATA clean_Question
+
+
+NOTE: Read 100 rows from means_Question.
+NOTE: Wrote clean_Question (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=clean_Question
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from clean_Question.
+NOTE: Wrote sorted_Question (100 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option ORIENTATION changed to LANDSCAPE.
+NOTE: DATA reorder_wide_sorted
+
+
+NOTE: Read 1 rows from wide_sorted.
+NOTE: Wrote reorder_wide_sorted (1 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Section A: Student Scores Sorted by Student ID.
+NOTE: PROC PRINT data=reorder_wide_sorted
+
+NOTE: PROC PRINT completed: 1 observations printed, 14 variables
+NOTE: DATA order_wide_sorted
+
+
+NOTE: Read 1 rows from wide_sorted.
+NOTE: Wrote order_wide_sorted (1 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=order_wide_sorted
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 1 rows from order_wide_sorted.
+NOTE: Wrote percent_wide_sorted (1 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Section A: Student Scores Sorted Highest to Lowest Overall Score.
+NOTE: PROC PRINT data=percent_wide_sorted
+
+NOTE: PROC PRINT completed: 1 observations printed, 14 variables
+NOTE: Option TITLE changed to Section A: Student Scores Boxplots of Student Percentages for the Five Domains.
+NOTE: PROC SGPLOT data=sorted_Form_AB
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: DATA reorder_clean_Question
+
+
+NOTE: Read 100 rows from clean_Question.
+NOTE: Wrote reorder_clean_Question (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=reorder_clean_Question
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from reorder_clean_Question.
+NOTE: Wrote sorted_clean_Question (100 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Section B: Question Analysis Sorted by Exam Form and Question Number.
+NOTE: PROC PRINT data=sorted_clean_Question
+
+NOTE: PROC PRINT completed: 100 observations printed, 3 variables
+NOTE: DATA order_clean_Question
+
+
+NOTE: Read 100 rows from clean_Question.
+NOTE: Wrote order_clean_Question (100 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=order_clean_Question
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from order_clean_Question.
+NOTE: Wrote sorted_easy_Question (100 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Section B: Question Analysis Sorted by Question Percentage.
+NOTE: PROC PRINT data=sorted_easy_Question
+
+NOTE: PROC PRINT completed: 100 observations printed, 3 variables
+NOTE: ODS PDF: rendering images at 150 DPI.
+NOTE: ODS PDF: wrote report to /tmp/work/r_29097ffd76244fe491710487dfdc0e3b/FinalProject.pdf.

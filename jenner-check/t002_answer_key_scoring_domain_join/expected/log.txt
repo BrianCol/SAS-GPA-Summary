@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.FormA
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote work.FormA (9 rows, 151 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Domains_FormA
+
+NOTE: Processing inline DATALINES (150 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote work.Domains_FormA (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA correctA
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Read 2 rows from FormA.
+NOTE: Wrote correctA (150 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=correctA
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC SQL 
+
+NOTE: Table work.Form_merged_A created.
+NOTE: PROC SQL statement used.
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Option TITLE changed to FormA and Domains FormA Merged.
+NOTE: PROC PRINT data=work.Form_merged_A
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
